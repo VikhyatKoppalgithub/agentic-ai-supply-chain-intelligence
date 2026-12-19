@@ -53,3 +53,7 @@ logs/
 *.twbr
 *.twb~
 .~*
+
+# Allow the final Tableau portfolio workbook
+!/tableau/
+!/tableau/LaDe_Supply_Chain_Analytics.twbx

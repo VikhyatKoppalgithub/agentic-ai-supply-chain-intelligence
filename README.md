@@ -188,6 +188,22 @@ Recommendations support human decision-making rather than automatically executin
 
 ## Tableau Business Intelligence
 
+### Download the Interactive Tableau Workbook
+
+[Download Tableau Packaged Workbook (.twbx)](tableau/LaDe_Supply_Chain_Analytics.twbx)
+
+The packaged workbook contains all six interactive dashboards
+and seven embedded analytical datasets.
+
+Download and open the workbook using Tableau Desktop or
+Tableau Reader to explore the dashboards, filters, and
+operational KPIs.
+
+The dashboards use historical analytical extracts rather
+than a live AWS connection.
+
+
+
 Six interactive dashboards were developed using exported analytical datasets.
 
 | Dashboard | Focus |
