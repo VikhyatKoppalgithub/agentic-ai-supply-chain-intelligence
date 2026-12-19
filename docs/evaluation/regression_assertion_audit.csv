@@ -1,0 +1,9 @@
+analytics_tool,expected_fact_count,missing_keys,incorrect_values,status
+city_delivery_performance,4,,,PASSED
+city_pickup_performance,4,,,PASSED
+pickup_risk_analysis,1,,,PASSED
+courier_productivity,2,,,PASSED
+hourly_demand_analysis,2,,,PASSED
+daily_demand_analysis,2,,,PASSED
+operational_bottlenecks,4,,,PASSED
+capacity_planning,2,,,PASSED

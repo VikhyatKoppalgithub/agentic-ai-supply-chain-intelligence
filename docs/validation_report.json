@@ -1,0 +1,145 @@
+{
+    "project": "Agentic AI Cloud Analytics - LaDe",
+    "version": "1.0",
+    "validation_date": "2026-12-18T08:29:43.438923",
+    "environment_validation": "PASS",
+    "aws_connectivity": "PASS",
+    "delivery_records": 472353,
+    "pickup_records": 531115,
+    "total_records": 1003468,
+    "analytics_datasets_validated": 8,
+    "exported_files_validated": 16,
+    "business_kpis_validated": 10,
+    "tableau_dashboards": 6,
+    "tableau_worksheets": 39,
+    "tableau_packaged_data_sources": 7,
+    "ai_agent_tests_passed": 4,
+    "ai_agent_tests_total": 4,
+    "targeted_recommendation_tests_passed": 3,
+    "targeted_recommendation_tests_total": 3,
+    "known_limitations": [
+        "Capacity planning assumes 10 pickups per courier-day.",
+        "Historical analytics do not guarantee future outcomes.",
+        "AI integration tests cover representative questions, not exhaustive scenarios.",
+        "Cloud data validation checks record counts, not full row-level equality.",
+        "Tableau validation checks package integrity, not rendered dashboard accuracy.",
+        "Recommendation validation checks domain and structure, not every evidence value.",
+        "Full notebook execution from a fresh kernel remains unverified.",
+        "Natural-language routing tests are representative, not exhaustive.",
+        "Capacity recommendations depend on assumed productivity targets.",
+        "Broad capacity requests may return both shortage and surplus recommendations."
+    ],
+    "overall_status": "PASS_WITH_KNOWN_LIMITATIONS",
+    "recommendation_engine_update": {
+        "validated_at": "2026-12-18T14:23:50.528429+00:00",
+        "status": "PASS",
+        "domain_regression": {
+            "tests": 8,
+            "passed": 8,
+            "pass_rate": 100,
+            "previous_pass_rate": 37.5
+        },
+        "edge_case_validation": {
+            "scenarios": 7,
+            "passed": 7,
+            "pass_rate": 100
+        },
+        "total_validated_scenarios": 15,
+        "improvements": [
+            "Corrected pickup delay routing",
+            "Validated all eight recommendation domains",
+            "Prevented unrequested priority thresholds",
+            "Prevented unrequested Top-N limits",
+            "Validated tool-category compatibility",
+            "Verified explicit severity filtering",
+            "Verified explicit priority filtering",
+            "Verified unsupported question handling",
+            "Verified empty input rejection"
+        ],
+        "notebook_synchronization": {
+            "status": "STATIC_VERIFICATION_PASSED",
+            "final_cell_count": 59,
+            "temporary_patch_removed": true,
+            "fresh_kernel_execution_verified": false
+        },
+        "module_sha256": "06cd574fb31e4c0cb0c3a70635587d123ad64a6f451b7b4b597cedf52c73095f",
+        "remaining_limitations": [
+            "Complex natural-language requests are not exhaustively tested",
+            "Full notebook execution from a fresh kernel remains unverified",
+            "Recommendations use historical evidence and planning assumptions"
+        ]
+    },
+    "agentic_analytics_update": {
+        "validated_at": "2026-12-18T15:57:30.535377+00:00",
+        "status": "PASS",
+        "issue_resolved": "Courier productivity questions using alternative natural-language phrasing were incorrectly rejected.",
+        "improvements": [
+            "Added deterministic courier productivity routing",
+            "Retained LLM-based fallback routing",
+            "Expanded courier productivity terminology",
+            "Synchronized notebook and standalone Python module",
+            "Added permanent routing regression tests"
+        ],
+        "routing_regression": {
+            "tests": 4,
+            "passed": 4,
+            "pass_rate": 100,
+            "aws_queries_executed": 0
+        },
+        "notebook_synchronization": {
+            "status": "STATIC_VERIFICATION_PASSED",
+            "final_cell_count": 120,
+            "routing_function_matches_module": true,
+            "temporary_maintenance_cells_removed": true,
+            "fresh_kernel_execution_verified": false
+        },
+        "module_sha256": "65c848b45ac58799474ff762ef28ae4d6f0cd28fa55b210420d488d092141d52"
+    },
+    "streamlit_regression": {
+        "status": "PASS",
+        "validation_method": "Manual end-to-end testing through Streamlit",
+        "tests": 3,
+        "passed": 3,
+        "pass_rate": 100,
+        "test_results": [
+            {
+                "question": "Which city has the highest average deliveries per active courier-day?",
+                "selected_tool": "courier_productivity",
+                "verification": "PASSED",
+                "city": "Shanghai",
+                "deliveries_per_courier_day": 29.42,
+                "response_time_seconds": 12.62,
+                "status": "PASS"
+            },
+            {
+                "question": "Which city has the highest number of deliveries per courier per day?",
+                "selected_tool": "courier_productivity",
+                "verification": "PASSED",
+                "city": "Shanghai",
+                "deliveries_per_courier_day": 29.42,
+                "response_time_seconds": 10.94,
+                "status": "PASS"
+            },
+            {
+                "question": "What was the total revenue generated by Shanghai?",
+                "selected_tool": "unknown",
+                "verification": "NOT_APPLICABLE",
+                "unsupported_question_rejected": true,
+                "fabricated_financial_figures": false,
+                "response_time_seconds": 1.51,
+                "status": "PASS"
+            }
+        ],
+        "average_supported_response_time_seconds": 11.78,
+        "remaining_limitations": [
+            "Targeted regression tests are not exhaustive",
+            "Response times depend on hardware and AWS latency",
+            "Unsupported-question handling is not universally guaranteed"
+        ]
+    },
+    "resolved_limitations": [
+        "Conflicting pickup delay recommendation filters resolved in tested regression scenarios.",
+        "Courier productivity routing failures resolved for the tested alternative question formulations."
+    ],
+    "last_updated_at": "2026-12-18T15:57:30.535844+00:00"
+}

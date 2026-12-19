@@ -1,0 +1,9 @@
+test_id,expected_tool,selected_tool,routing_passed,verification_passed,answerable,response_passed,expected_facts,passed_facts,missing_facts,incorrect_values,status,execution_seconds,error
+1,city_delivery_performance,city_delivery_performance,True,True,True,True,4,4,,,PASSED,9.72,
+2,city_pickup_performance,city_pickup_performance,True,True,True,True,4,4,,,PASSED,6.38,
+3,pickup_risk_analysis,pickup_risk_analysis,True,True,True,True,1,1,,,PASSED,6.71,
+4,courier_productivity,courier_productivity,True,True,True,True,2,2,,,PASSED,12.87,
+5,hourly_demand_analysis,hourly_demand_analysis,True,True,True,True,2,2,,,PASSED,11.61,
+6,daily_demand_analysis,daily_demand_analysis,True,True,True,True,2,2,,,PASSED,15.68,
+7,operational_bottlenecks,operational_bottlenecks,True,True,True,True,4,4,,,PASSED,13.05,
+8,capacity_planning,capacity_planning,True,True,True,True,2,2,,,PASSED,15.76,

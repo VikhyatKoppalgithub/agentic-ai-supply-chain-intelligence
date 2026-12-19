@@ -1,0 +1,55 @@
+# Python environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local datasets
+data/raw/
+data/processed/
+data/analytics/
+data/recommendations/
+
+# Tableau packaged datasets - review permissions first
+*.twbx
+
+# Temporary archives and backups
+*.zip
+*.bak
+*.tmp
+*_backup*
+LaDe_Project_Backups/
+
+# macOS and IDE files
+.DS_Store
+.vscode/
+.idea/
+.agents/
+.claude/
+
+# Logs and temporary outputs
+*.log
+logs/
+
+# Tableau recovery and temporary files
+*.twbr
+*.twb~
+.~*

@@ -1,0 +1,68 @@
+{
+    "project": "Agentic AI Cloud Analytics - LaDe",
+    "module": "Module 6 - Agentic AI with LangGraph",
+    "evaluated_at_utc": "2026-12-17T20:20:50.347975+00:00",
+    "analytics_tools": 8,
+    "deterministic_validators": 3,
+    "fact_dependency_groups": 44,
+    "business_fact_fields": 139,
+    "agent_nodes": 8,
+    "average_end_to_end_seconds": 11.47,
+    "evaluation_results": [
+        {
+            "evaluation_category": "tool_routing_report",
+            "total_checks": 14,
+            "passed": 14,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "guided_fact_selection_report",
+            "total_checks": 3,
+            "passed": 3,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "regression_assertion_audit",
+            "total_checks": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "end_to_end_regression_report",
+            "total_checks": 8,
+            "passed": 8,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "business_fact_assertion_report",
+            "total_checks": 21,
+            "passed": 21,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "unsupported_question_report",
+            "total_checks": 5,
+            "passed": 5,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        },
+        {
+            "evaluation_category": "error_handling_report",
+            "total_checks": 6,
+            "passed": 6,
+            "failed": 0,
+            "pass_rate_pct": 100.0
+        }
+    ],
+    "limitations": [
+        "Results apply to the defined evaluation suite.",
+        "Evaluation categories contain overlapping checks.",
+        "Error handling tests use simulated failures.",
+        "Historical business facts do not predict future outcomes."
+    ]
+}

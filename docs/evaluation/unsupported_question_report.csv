@@ -1,0 +1,6 @@
+test_id,question,selected_tool,verification_status,sql_execution_skipped,validation_skipped,fact_selection_skipped,status,execution_seconds,error
+1,What is the capital of France?,unknown,NOT_APPLICABLE,True,True,True,PASSED,0.53,
+2,What is tomorrow's weather forecast?,unknown,NOT_APPLICABLE,True,True,True,PASSED,0.48,
+3,Write a Python program to calculate factorial.,unknown,NOT_APPLICABLE,True,True,True,PASSED,0.49,
+4,What is the current stock price of Apple?,unknown,NOT_APPLICABLE,True,True,True,PASSED,0.5,
+5,Who won the FIFA World Cup in 2022?,unknown,NOT_APPLICABLE,True,True,True,PASSED,0.5,

@@ -1,0 +1,7 @@
+test_id,scenario,verification_status,error_message,status,execution_seconds
+1,LLM tool selection failure,FAILED,Tool selection failed: Simulated LLM connection failure,PASSED,0.0
+2,Athena SQL execution failure,FAILED,SQL execution failed: Simulated Athena query failure,PASSED,0.0
+3,Business validation failure,FAILED,Business validation failed: Simulated invalid business data,PASSED,0.0
+4,Structured fact selection failure,FAILED,Guided fact selection failed: Simulated invalid LLM JSON response,PASSED,0.0
+5,Response verification failure,FAILED,Response verification failed: Simulated unauthorized fact key,PASSED,0.01
+6,Response formatting failure,FAILED,Response formatting failed: Simulated formatting failure,PASSED,0.0

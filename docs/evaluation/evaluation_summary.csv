@@ -1,0 +1,8 @@
+evaluation_category,total_checks,passed,failed,pass_rate_pct
+tool_routing_report,14,14,0,100.0
+guided_fact_selection_report,3,3,0,100.0
+regression_assertion_audit,8,8,0,100.0
+end_to_end_regression_report,8,8,0,100.0
+business_fact_assertion_report,21,21,0,100.0
+unsupported_question_report,5,5,0,100.0
+error_handling_report,6,6,0,100.0
